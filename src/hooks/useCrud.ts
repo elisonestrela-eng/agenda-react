@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react"
 import axios from "axios"
 
-const API_URL = "http://localhost:3001"
+const API_URL = "http://localhost:3000"
 
 export function useCrud<T>(endpoint: string) {
   const [data, setData] = useState<T[]>([])
